@@ -1,11 +1,11 @@
-## [2026-11-30] Enterprise Release Notes
+## [2026-12-01] Enterprise Release Notes
 
 ### 🚀 Performance Improvements
 - Bumped temporal dependencies to latest epoch.
-- Implemented zero-latency date lookup caching.
+- Adjusted leap-second buffer strategy.
 
 ### 🛡️ Security
-- Aligned celestial drift variables.
+- Refactored internal calendar pointer arithmetic.
 
 ### 📦 Metadata
 - **Compliance Verified**: ✅
