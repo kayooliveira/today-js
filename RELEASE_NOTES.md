@@ -1,8 +1,8 @@
-## [2026-12-04] Enterprise Release Notes
+## [2026-12-05] Enterprise Release Notes
 
 ### 🚀 Performance Improvements
+- Adjusted leap-second buffer strategy.
 - Re-calibrated daily cron-job with UTC-0 alignments.
-- Refactored internal calendar pointer arithmetic.
 
 ### 🛡️ Security
 - Reduced carbon footprint of date calculation by 0.0001%.
